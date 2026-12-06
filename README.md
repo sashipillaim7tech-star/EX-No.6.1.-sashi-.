@@ -25,44 +25,70 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1.Create the given gear sketch, create a NEW SKETCH and change the DOCUMENT SETTINGS from PART DESIGN to HYBRID DESIGN.
+<img width="383" height="218" alt="Screenshot 2026-11-29 113954" src="https://github.com/user-attachments/assets/046e4d1c-6f95-4ed9-be6c-46657592f856" />
+<img width="330" height="142" alt="Screenshot 2026-11-29 114009" src="https://github.com/user-attachments/assets/351d29dd-e5c8-44cc-a167-3a52b591eb75" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2.Create a sketch on the TOP PLANE. Create a LINE vertical to a distance of 22mm from the origin using MIDPOINT LINE. Create another LINE at the end of that line INCLINED to a distance of 20mm.
+<img width="762" height="1371" alt="image" src="https://github.com/user-attachments/assets/536f390e-79fc-4eb9-98c0-b81aa7803ded" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+3.Create a LINE at the end of that line horizontal to a distance of 30.30mm. Create another line at the end of that line inclined to a distance of 18.85mm.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+4.Create a LINE at the end of that line vertical to a distance of 15.98mm. Create another line inclined to that point to a distance of 18.85mm. Create another line horizontal to a distance of 30.39mm, and create a line inclined to a distance of 20mm.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+5.Use SKETCH DIMENSION to ensure that the distance between the point at the origin and the point on the inclined line will be 17.60mm, and that the distance between the 30.39mm line and the 15.98mm line will be 14.10mm.
+<img width="1330" height="904" alt="image" src="https://github.com/user-attachments/assets/f871d0e8-5c3f-4413-8ad5-fcaabbaec008" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+6.Once the sketch is finished, it forms the given sketch. Create a CIRCLE at the top of the sketch with a diameter of 3mm, and create another circle at the same top position with a diameter of 3mm.
 
-## INPUT: 
+7.Use SKETCH DIMENSION to fix the position of the two circles by ensuring that the distance between each circle and the two lines is 4mm and 2.75mm.
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+8.Create a circle at the middle of the sketch with a diameter of 3mm, and create another circle at the same position. Use SKETCH DIMENSION to ensure that the distance between them is 10.30mm.
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+9.Create two circles at the end of the sketch with a diameter of 3mm. Use SKETCH DIMENSIONS to ensure that the distance between each circle and the line is 5mm and 4mm.
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+10.Create a CIRCLE with a diameter of 17mm, and use SKETCH DIMENSION to set the distance between the circle and the line to 13mm.
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+11.EXTRUDE the created sketch and change it to a NEW COMPONENT, extruding it to a distance of 3mm. Save it as a Base plate.
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+12.Create another component on the TOP PLANE. Using the UTILITIES, which contains ADD-INS, use SCRIPTS AND ADD-INS in the ADD-INS. Use spurgear from the ADD-INS.
+<img width="1599" height="599" alt="image" src="https://github.com/user-attachments/assets/f838b751-a429-497a-95a0-53767f9bfab6" />
+<img width="1600" height="622" alt="image" src="https://github.com/user-attachments/assets/bd29c47b-6333-4b7a-8483-1f011129aea5" />
+<img width="312" height="626" alt="Screenshot 2026-11-30 205137" src="https://github.com/user-attachments/assets/8c8f4f71-b7d1-4bd5-a831-bcc77157792d" />
+
+13.Specify the Gear module as 1.125mm, the Gear thickness as 3mm, the Root fillet radius as 0.1mm, and the Hole diameter as 3mm.
+
+14.Create a SLOT at the center of the gear to a distance of 31mm and a height of 8mm. Create an inner circle with a diameter of 3mm.
+<img width="1385" height="1406" alt="image" src="https://github.com/user-attachments/assets/ea11d585-73e9-4d78-81eb-6d3606c2e2b6" />
+
+15.EXTRUDE, change the component to a NEW COMPONENT, and extrude it to a distance of 3mm. Save it as a Gear module.
+
+16.Create a component on the TOP PLANE. Create two CIRCLES with diameters of 7mm and 3mm at the origin. Use LINE to create a line to a distance of 31mm, and create the same two circles with the same diameters.
+
+17.Create a line joining the two outer circles, and use the MIRROR option to mirror it. Use SKETCH DIMENSIONS to make the distance between the center line and the mirrored lines 1.5mm. Use the TRIM option to trim the unwanted lines.
+<img width="1184" height="1600" alt="image" src="https://github.com/user-attachments/assets/66364c5f-6a89-40aa-9f52-c7794ca40f65" />
+
+18.EXTRUDE, change it to a NEW COMPONENT, and extrude it to a distance of 3mm. Save it as a CONNECTION ROD.
+
+19.Create another component on the TOP PLANE. Create a CENTER-POINT SLOT to a distance of 22mm and a height of 10mm. Create inner circles at both inner points with a diameter of 3mm.
+
+20.Use the LINE option to create a line perpendicular to the inner point of the slot, and extend the line to make it look like the given sketch. Use SKETCH DIMENSIONS to ensure that the distance between the point and the created point will be 34.39mm, and the angle will be 157.67 degrees.
+
+21.EXTRUDE, make it a NEW COMPONENT, and extrude it to a distance of 3mm.
+
+22.Once the sketch is finished, it's time to assemble the parts. First, use the COPY AND PASTE option to make a copy of the gear module, the connection rod, and the sharper teeth component.
+
+23.Assemble these components in the Base plate using the JOINT option in the ASSEMBLE box. First, assemble the gear module with the base plate. Then assemble the connection rod with the gear module, and then assemble the sharper teeth component with the base plate and the connection rod. Change these components from RIGID to 
+<img width="1581" height="1600" alt="image" src="https://github.com/user-attachments/assets/be633a09-6d8b-484a-a8e8-7b109cf2c6e0" />
+
+24.REVOLVE so that they produce motion.
+Once the sketch is finished, create a drawing mode, sketch the drawing, and make it a shaded sketch.
+
+
 
 ## OUTPUT:
+<img width="1917" height="950" alt="Screenshot 2026-11-30 205622" src="https://github.com/user-attachments/assets/f8eb3fc8-a062-4dde-a3fa-1914d5b6b894" />
+<img width="1917" height="952" alt="Screenshot 2026-11-30 205938" src="https://github.com/user-attachments/assets/dc427c1c-e80a-4761-ac8d-81aafb3d28a6" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
